@@ -75,6 +75,9 @@ export interface FeaturedProject {
   headlineMetric: string;
   repoUrl?: string;
   liveDemoUrl?: string;
+  liveDemoLabel?: string;
+  secondaryDemoUrl?: string;
+  secondaryDemoLabel?: string;
   tags: string[];
   overview: string;
   audienceTakeaway: string;
@@ -499,9 +502,13 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     summary:
       'Custom Google Sheets and Google Apps Script intake form and operational workflow built for a local Dodge dealership to standardize data entry and eliminate manual tracking errors.',
     headlineMetric: 'Streamlining interdepartment workflows through tooling',
+    liveDemoUrl: 'https://docs.google.com/spreadsheets/d/1P12GVbDuYEk7ykAYVhRLVH6w6KMXciaZSoO3n9vKcSM/edit?usp=sharing',
+    liveDemoLabel: 'Sandbox Sheet',
+    secondaryDemoUrl: 'https://script.google.com/macros/s/AKfycbwKotSRvft9zqZmfMiSDJf36Vlsv3MZSsDxDz9WIU-sOV3hmFso80lv-rPfmZuGi6zjow/exec',
+    secondaryDemoLabel: 'Live Webform',
     tags: ['Google Apps Script', 'JavaScript', 'Google Sheets', 'Data Validation', 'Workflow Design'],
     overview:
-      'I noticed recurring issues at a dodge dealership where my fiance works as a delivery coordinator. Namely, poor communication between departments and missing information leading to missed deliveries and delays. I then desinged and implemented a solution using Google Apps Script and Google Sheets to ',
+      'I noticed recurring issues at a local Dodge dealership where my fiance works as a delivery coordinator, including communication gaps between departments and missing vehicle details that led to missed deliveries and delays. I designed and implemented a custom webform and multi-tab Google Sheets workflow powered by Google Apps Script to standardize intake, route department notifications automatically, and track reconditioning status in real time.',
     audienceTakeaway:
       'Demonstrates pragmatic development for non-technical end users: enforcing data quality at input, automating repetitive spreadsheet work, and building guardrails against human error.',
     metrics: [

@@ -87,7 +87,7 @@ export function ProjectCard({
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
           </Link>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
             {project.liveDemoUrl && (
               <a
                 href={project.liveDemoUrl}
@@ -95,7 +95,18 @@ export function ProjectCard({
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-xs font-medium text-accent transition-colors hover:text-purple-300"
               >
-                <span>Dashboard</span>
+                <span>{project.liveDemoLabel ?? 'Dashboard'}</span>
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            )}
+            {project.secondaryDemoUrl && (
+              <a
+                href={project.secondaryDemoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-medium text-accent transition-colors hover:text-purple-300"
+              >
+                <span>{project.secondaryDemoLabel ?? 'Webform'}</span>
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
             )}
@@ -110,7 +121,8 @@ export function ProjectCard({
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
             ) : (
-              !project.liveDemoUrl && (
+              !project.liveDemoUrl &&
+              !project.secondaryDemoUrl && (
                 <span className="text-xs font-medium text-muted">Private / Client</span>
               )
             )}

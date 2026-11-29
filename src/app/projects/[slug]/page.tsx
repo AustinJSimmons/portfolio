@@ -106,7 +106,18 @@ export default async function ProjectDetailPage({
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-xl border border-purple-400/40 bg-accent-soft px-4 py-2 text-xs font-semibold text-accent transition-colors hover:bg-purple-500/25"
               >
-                <span>Live Dashboard</span>
+                <span>{project.liveDemoLabel ?? 'Live Dashboard'}</span>
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            )}
+            {project.secondaryDemoUrl && (
+              <a
+                href={project.secondaryDemoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-accent-strong px-4 py-2 text-xs font-semibold text-white btn-neon hover:bg-purple-400"
+              >
+                <span>{project.secondaryDemoLabel ?? 'Live Demo'}</span>
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
             )}
