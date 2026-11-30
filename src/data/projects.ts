@@ -201,11 +201,6 @@ export const PROFILE = {
   // EDIT [Overview (/) — "Interests" section]: Add, remove, or edit your current interests and topics of study
   interests: [
     {
-      topic: 'Edge AI & On-Device ML',
-      description:
-        'Running lightweight inference and decision-making directly on resource-constrained microcontrollers without relying on cloud connectivity.',
-    },
-    {
       topic: 'GPU & Computer Architecture',
       description:
         'Exploring SIMT execution, custom ISA design, memory hierarchies, and hardware simulation in C++ and SystemC.',
@@ -213,7 +208,7 @@ export const PROFILE = {
     {
       topic: 'Embedded Firmware & Home Lab',
       description:
-        'Building out a personal electronics and firmware workbench for STM32 bare-metal drivers, DMA pipelines, and hardware bring-up.',
+        'Building out a personal electronics projects in the home lab, to help bridge the gap between my education and the professional field of embedded systems development.',
     },
   ] satisfies InterestItem[],
 };
@@ -340,7 +335,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     liveDemoUrl: 'https://pcos-diagnostic-dashboard-lx9z2zffjzysg2hsxvzhdw.streamlit.app/',
     tags: ['Python', 'XGBoost', 'SHAP', 'K-Means', 'Streamlit', 'pytest'],
     overview:
-      'Built on a clinical dataset of 541 patients (177 PCOS cases, 364 controls) across 41 features—spanning hormonal lifestyle, and ultrasound findings from 10 hospitals in Kerala, India. Rather than stopping at a single accuracy score, the pipeline tests whether non-invasive symptoms and vitals alone can support accessible screening when expensive lab or ultrasound tests are unavailable.',
+      'Built on a clinical dataset of 541 patients (177 PCOS cases, 364 controls) across 41 features. These spanned hormonal, lifestyle, and ultrasound findings from 10 hospitals in Kerala, India. Rather than stopping at a single accuracy score, the pipeline tests whether non-invasive symptoms and vitals alone can support accessible screening when expensive lab or ultrasound tests are unavailable.',
     audienceTakeaway:
       'Demonstrates statistical rigor (identical 5-fold stratified CV splits + Wilcoxon signed-rank validation), model interpretability (SHAP + LR coefficients), and production-minded delivery (tested multi-page UI).',
     metrics: [
@@ -380,20 +375,14 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
         challenge:
           'Avoiding cherry-picked model comparisons when multiple classifiers perform closely (~0.94–0.96 AUC).',
         solution:
-          'Standardized all 5 models on identical 5-fold stratified CV splits (NB07) and ran Bonferroni-corrected Wilcoxon signed-rank tests—confirming pairwise differences were statistically non-significant and justifying simpler interpretable models where appropriate.',
+          'Standardized all 5 models on identical 5-fold stratified CV splits (NB07) and ran Bonferroni-corrected Wilcoxon signed-rank tests. This confirmed pairwise differences were statistically non-significant and helped justify simpler interpretable models where appropriate.',
       },
       {
         challenge:
           'Clinical models often rely on costly hormone panels and ultrasound counts that are inaccessible for early screening.',
         solution:
           'Built a parallel Low-Cost Screening track restricted to symptoms and vitals (NB08 & Risk Calculator), retaining 0.875–0.889 AUC while clearly documenting sensitivity/specificity trade-offs.',
-      },
-      {
-        challenge:
-          'Ensuring the Streamlit UI remained reliable as notebooks and processed artifacts evolved.',
-        solution:
-          'Decoupled notebook outputs into data/processed/cleaned_data.csv, centralized styling/themes in app/styles.py, and added pytest checks in tests/test_dashboard.py.',
-      },
+      }
     ],
     contributions: {
       items: [

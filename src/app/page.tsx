@@ -179,7 +179,7 @@ export default function OverviewPage() {
           Where Embedded Systems &amp; Data Science Meet
         </h2>
         <p className="text-[15px] leading-relaxed text-zinc-300">
-          My embedded firmware work (STM32, DMA, real-time acquisition) and ongoing C++/SystemC GPU simulator give me comfort below the Python abstraction layer, while my data science coursework and capstone train me to validate claims statistically. Together, that combination lets me work across the full stack—from hardware-level data acquisition to modeling and interactive visualization.
+          My embedded firmware work (STM32, DMA, real-time acquisition) and ongoing C++/SystemC GPU simulator give me comfort below the Python abstraction layer, while my data science coursework and capstone train me to statistically validate claims. Together, that combination lets me work across the full stack, from hardware-level data acquisition to modeling and interactive visualization.
         </p>
       </section>
     </div>
