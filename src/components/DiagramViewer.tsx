@@ -13,7 +13,7 @@ export function DiagramViewer() {
 
   const completedCount = SIM_GPU_MILESTONES.filter((m) => m.done).length;
   const frameBg =
-    active.canvas === 'light' ? 'bg-zinc-100' : 'bg-background';
+    active.canvas === 'light' ? 'bg-zinc-100' : 'bg-[#09090b]';
 
   return (
     <div className="space-y-6">
